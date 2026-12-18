@@ -1,5 +1,12 @@
 # TechHub – Multi-Vendor Tech E-Commerce Platform
 
+![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Language](https://img.shields.io/badge/Language-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Architecture](https://img.shields.io/badge/Architecture-MVVM-6A5ACD?style=for-the-badge)
+![Backend](https://img.shields.io/badge/Backend-Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Services](https://img.shields.io/badge/Services-FCM-FF6F00?style=for-the-badge&logo=firebase&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Completed-2EA44F?style=for-the-badge)
+
 **A multi-role Android marketplace for technology products, featuring comprehensive e-commerce workflows, intelligent PC building, and specification-based smartphone discovery.**
 
 TechHub is an Android e-commerce platform connecting customers, technology vendors, and administrators through a centralized marketplace. Beyond conventional online shopping, it integrates specialized tools for PC component compatibility analysis, hardware bottleneck evaluation, and smartphone discovery.
