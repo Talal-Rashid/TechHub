@@ -1,53 +1,60 @@
 # TechHub – Multi-Vendor Tech E-Commerce Platform
 
-**A multi-role Android marketplace for technology products, combining e-commerce functionality with specialized tools for PC building and smartphone discovery.**
+**A multi-role Android marketplace for technology products, featuring comprehensive e-commerce workflows, intelligent PC building, and specification-based smartphone discovery.**
 
-TechHub is designed to bring customers, technology vendors, and administrators together through a centralized marketplace. Beyond conventional product browsing and purchasing, the platform aims to provide tools that help users evaluate hardware compatibility and discover smartphones based on their specifications.
+TechHub is an Android e-commerce platform connecting customers, technology vendors, and administrators through a centralized marketplace. Beyond conventional online shopping, it integrates specialized tools for PC component compatibility analysis, hardware bottleneck evaluation, and smartphone discovery.
 
-## Project Status
+## Key Features
 
-Under active development.
+### 1. Multi-Vendor Marketplace
 
-### Implemented Features
+- Browse technology products across multiple categories.
+- Explore products using category-based filtering.
+- Vendor product listings and inventory management.
+- Product uploads and listing management.
+- Shopping cart, checkout, and order processing.
+- Order tracking and status updates.
 
-- Android application navigation and initial screen structure.
-- Firebase Authentication integration.
-- Cloud Firestore integration.
-- Role-based login and access workflows.
-- Administrator panel for reviewing and approving accounts.
-- Fallback administrator account for initial administrative access.
+### 2. PC Builder
 
-### Planned Features
+An interactive PC configuration tool designed to help users assemble compatible computer systems.
 
-#### Marketplace and Product Management
-- Vendor product uploads and listing management.
-- Product categories and filtering.
-- User profiles with viewing and editing capabilities.
-- Shopping cart, checkout, and order tracking.
+- Select and configure PC components.
+- Validate component compatibility.
+- Analyze potential hardware bottlenecks.
+- Evaluate configurations before purchasing components.
 
-#### PC Builder
-- Interactive PC component selection.
-- Component compatibility validation.
-- Hardware bottleneck analysis.
-- Guidance for assembling compatible PC configurations.
+### 3. Phone Finder
 
-#### Phone Finder
-- GSMArena-style smartphone discovery and search.
-- Specification-based filtering and comparison.
-- Smartphone recommendations based on user-selected requirements.
+A smartphone discovery tool inspired by GSMArena's specification-based search experience.
 
-#### Communication and Notifications
-- Email notifications for account approvals.
-- Real-time communication between customers and vendors.
-- Push notifications through Firebase Cloud Messaging.
+- Search and explore smartphone specifications.
+- Filter devices using technical specifications.
+- Compare available devices.
+- Discover phones based on user requirements.
 
-## User Roles
+### 4. User Management and Role-Based Access
 
-| Role | Responsibilities |
+TechHub supports three distinct user roles:
+
+| Role | Capabilities |
 |---|---|
-| Customer | Browse products, discover devices, and place orders. |
-| Vendor | Manage product listings and fulfill customer orders. |
-| Administrator | Approve users and vendors and oversee platform operations. |
+| Customer | Browse products, use discovery tools, place orders, and communicate with vendors. |
+| Vendor | Manage product listings, handle orders, and communicate with customers. |
+| Administrator | Approve users and vendors, manage platform data, and oversee marketplace operations. |
+
+Additional account functionality includes:
+- Firebase authentication.
+- Administrator-controlled account approval.
+- User profile viewing and updating.
+- Email notifications for account approvals.
+
+### 5. Order Management and Communication
+
+- Shopping cart and checkout workflows.
+- Order processing and tracking.
+- Real-time chat between customers and vendors.
+- Push notifications for relevant application events.
 
 ## Technology Stack
 
@@ -57,21 +64,21 @@ Under active development.
 | Platform | Android |
 | UI | Android XML |
 | Architecture | MVVM |
-| ViewModel and State Observation | Android ViewModel, LiveData |
+| UI State Management | ViewModel, LiveData |
 | Authentication | Firebase Authentication |
 | Database | Cloud Firestore |
-| Storage | Firebase Storage (planned) |
+| File Storage | Firebase Storage |
 | Navigation | Android Navigation Component |
-| Push Notifications | Firebase Cloud Messaging (planned) |
+| Push Notifications | Firebase Cloud Messaging |
 
 ## Architecture
 
 TechHub follows the Model-View-ViewModel (MVVM) architectural pattern.
 
 - **View:** Android XML layouts and application screens.
-- **ViewModel:** Handles UI-related state and application logic.
-- **Model:** Represents application data and backend interactions.
-- **Firebase:** Provides authentication and cloud database services.
+- **ViewModel:** Manages UI-related state and application logic.
+- **Model:** Handles application data and backend interactions.
+- **Firebase:** Provides authentication, cloud database, and file storage services.
 
 ## Getting Started
 
@@ -96,12 +103,14 @@ TechHub follows the Model-View-ViewModel (MVVM) architectural pattern.
    - Register the Android application using its package name.
    - Download `google-services.json`.
    - Place it in the appropriate app module directory.
-   - Enable Firebase Authentication and Cloud Firestore.
+   - Enable Firebase Authentication, Cloud Firestore, and Firebase Storage.
 
-4. Sync the Gradle project and allow dependencies to resolve.
+4. Configure Firebase Cloud Messaging and any required notification settings.
 
-5. Build and run the application on an emulator or physical Android device.
+5. Sync the Gradle project and resolve dependencies.
 
-## Future Development
+6. Build and run the application on an emulator or compatible Android device.
 
-The roadmap focuses on completing the marketplace workflows, expanding product discovery capabilities, and implementing the PC Builder and Phone Finder modules.
+## Project Status
+
+Completed multi-vendor Android e-commerce application featuring role-based marketplace workflows, PC component configuration, and smartphone discovery.
